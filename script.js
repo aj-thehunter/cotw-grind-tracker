@@ -348,6 +348,7 @@ const rareData = {
 
     "Ankole-Watusi": ["Albino","Melanistic","Brindle","Brindle Piebald"],
     "Père David’s Deer": ["Albino","Melanistic","Leucistic","Mosaic","Piebald"],
+    "Scimitar-Horned Oryx": ["Albino","Melanistic","Leucistic","Piebald"],
     "Canada Goose": ["Albino","Brown Hybrid","Light Grey Leucistic","Melanistic","White Hybrid"],
     "European Rabbit": ["Albino","Leucistic","Light Grey","Melanistic"],
     "Ring-Necked Pheasant": ["Albino","Leucistic","Melanistic"],
