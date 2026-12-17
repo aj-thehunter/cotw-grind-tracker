@@ -188,6 +188,23 @@ const greatOneData = {
         ]
     },
 
+    "Scimitar-Horned Oryx": {
+        racks: [
+            "Typical",
+            "Handlebar",
+            "Quad",
+            "Curl"
+        ],
+        furs: [
+            "Fabled Caliche",
+            "Fabled Haboob",
+            "Fabled Sandweaver",
+            "Fabled Sirroco",
+            "Fabled Thunderstone",
+            "Fabled Wadi"
+        ]
+    },
+
     "Taruca": {
         furs: [
             "Fabled Cirrus",
